@@ -1,0 +1,137 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  
+  body {
+    margin: 0;
+    background: #f2f4f7;
+  }
+  
+  /* FULL PAGE CENTER */
+  .page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  /* RECEIPT CARD */
+  .invoice {
+    background: #fff;
+    width: 420px;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.15);
+    text-align: center;
+  }
+  
+  /* HEADER */
+  .header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    justify-content: center;
+  }
+  
+  .logo {
+    width: 80px;
+  }
+  
+  .company h2 {
+    margin: 0;
+    font-size: 20px;
+  }
+  
+  .company p {
+    margin: 2px 0;
+    font-size: 12px;
+    color: #555;
+  }
+  
+  /* TITLE */
+  h1 {
+    margin: 20px 0;
+    color: #00bcd4;
+  }
+  
+  /* INFO */
+  .info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    margin-bottom: 15px;
+  }
+  
+  /* TABLE */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+  }
+  
+  table th {
+    text-align: left;
+    padding: 8px;
+    background: #f7f7f7;
+    font-size: 13px;
+  }
+  
+  table td {
+    text-align: right;
+    padding: 8px;
+    font-size: 13px;
+  }
+  
+  /* PAID STATUS */
+  .paid {
+    color: green;
+    font-weight: bold;
+  }
+  
+  /* QR SECTION */
+  .qr-section {
+    margin: 20px 0;
+  }
+  
+  #qrcode {
+    display: flex;
+    justify-content: center;
+    margin: 10px 0;
+  }
+  
+  .qr-note {
+    font-size: 12px;
+    color: #777;
+  }
+  
+  /* THANK YOU */
+  .thanks {
+    margin-top: 15px;
+    font-weight: bold;
+  }
+  
+  /* BUTTON */
+  button {
+    margin-top: 20px;
+    padding: 10px 24px;
+    border: none;
+    background: #00bcd4;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+  }
+  
+  /* PRINT */
+  @media print {
+    body {
+      background: white;
+    }
+    button {
+      display: none;
+    }
+    .invoice {
+      box-shadow: none;
+    }
+  }
+  

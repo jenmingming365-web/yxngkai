@@ -1,0 +1,1198 @@
+/* =====================================
+   Yxng Kai – Topup (Final Cyan + White)
+   Responsive, Clean, Consistent Theme
+===================================== */
+
+:root {
+  --cyan: #00e5ff;
+  --cyan-dark: #00bcd4;
+  --white: #ffffff;
+  --light: #f7fafb;
+  --dark: #00252d;
+}
+
+/* ======== GLOBAL ======== */
+body {
+  margin: 0;
+  font-family: "Poppins", Arial, sans-serif;
+  background: var(--white);
+  color: var(--dark);
+  overflow-x: hidden;
+}
+
+a {
+  color: var(--cyan-dark);
+  text-decoration: none;
+  transition: 0.3s;
+}
+a:hover {
+  color: var(--cyan);
+}
+
+/* ======== HEADER ======== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 25px;
+  background: linear-gradient(90deg, var(--cyan), var(--cyan-dark));
+  color: var(--white);
+  box-shadow: 0 2px 8px rgba(0, 230, 255, 0.3);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+header .logo {
+  height: 35px;
+}
+
+nav a {
+  color: var(--white);
+  font-weight: 600;
+  margin-left: 16px;
+  font-size: 0.95rem;
+}
+
+nav a.active {
+  text-decoration: underline;
+}
+
+/* ======== HERO (Homepage) ======== */
+.hero {
+  text-align: center;
+  padding: 80px 20px 60px;
+  background: linear-gradient(180deg, var(--cyan), var(--white));
+  color: var(--dark);
+}
+
+.hero img.logo {
+  width: 140px;
+  height: auto;
+  margin-bottom: 15px;
+}
+
+.hero h1 {
+  font-size: 2rem;
+  font-weight: 800;
+  text-shadow: 0 0 10px rgba(0, 230, 255, 0.4);
+}
+.hero p {
+  margin-bottom: 20px;
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+.btn-glow {
+  background: var(--cyan);
+  color: var(--dark);
+  border: none;
+  padding: 10px 25px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 0 12px rgba(0, 230, 255, 0.4);
+  transition: 0.3s;
+  font-size: 0.95rem;
+}
+.btn-glow:hover {
+  background: var(--white);
+  color: var(--cyan-dark);
+  box-shadow: 0 0 25px var(--cyan);
+}
+
+/* ======== GAMES SECTION ======== */
+.games {
+  text-align: center;
+  background: var(--white);
+  padding: 50px 20px;
+}
+.games h2 {
+  font-size: 1.6rem;
+  color: var(--cyan-dark);
+  margin-bottom: 25px;
+}
+.game-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 25px;
+  justify-items: center;
+}
+.game-card {
+  background: var(--white);
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  width: 200px;
+  transition: 0.3s;
+  box-shadow: 0 0 12px rgba(0, 230, 255, 0.15);
+}
+.game-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px rgba(0, 230, 255, 0.25);
+}
+.game-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.game-card h3 {
+  color: var(--dark);
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin: 8px 0;
+}
+
+/* ======== TOP-UP PAGE ======== */
+.banner {
+  text-align: center;
+  background: linear-gradient(180deg, var(--cyan), var(--white));
+  padding: 25px 0;
+}
+.banner img {
+  width: 90%;
+  max-width: 500px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 230, 255, 0.2);
+}
+
+.topup-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 30px 25px;
+  background: var(--light);
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0, 230, 255, 0.1);
+  border: 1px solid rgba(0, 230, 255, 0.1);
+}
+.topup-container h2 {
+  text-align: center;
+  color: var(--cyan-dark);
+  margin-bottom: 20px;
+  font-size: 1.4rem;
+}
+
+/* Input group */
+.input-group {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+.input-group input {
+  padding: 8px;
+  width: 160px;
+  border: 2px solid var(--cyan);
+  border-radius: 8px;
+  background: var(--white);
+  text-align: center;
+  color: var(--dark);
+  font-weight: 600;
+  transition: 0.3s;
+}
+.input-group input:focus {
+  outline: none;
+  box-shadow: 0 0 10px var(--cyan);
+}
+#checkIdBtn {
+  background: var(--cyan);
+  color: var(--dark);
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 0 10px rgba(0, 230, 255, 0.4);
+}
+#checkIdBtn:hover {
+  background: var(--white);
+  color: var(--cyan-dark);
+}
+
+/* Player name display */
+.username-display {
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 20px;
+  font-size: 0.95rem;
+}
+
+/* Diamonds */
+.diamond-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+  margin-bottom: 25px;
+}
+.diamond-item {
+  background: var(--white);
+  border: 2px solid var(--cyan);
+  border-radius: 8px;
+  text-align: center;
+  padding: 10px;
+  font-weight: 600;
+  transition: 0.3s;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+.diamond-item:hover,
+.diamond-item.selected {
+  background: var(--cyan);
+  color: var(--dark);
+  box-shadow: 0 0 12px var(--cyan);
+}
+
+/* Payment */
+.payment-options {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+.payment-options label {
+  background: var(--white);
+  border: 2px solid var(--cyan);
+  border-radius: 6px;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+.payment-options label:hover {
+  background: var(--cyan);
+  color: var(--dark);
+}
+
+/* Terms + total */
+.terms {
+  text-align: center;
+  margin-bottom: 12px;
+  font-size: 0.9rem;
+}
+.total-box {
+  text-align: center;
+  font-weight: 700;
+  color: var(--cyan-dark);
+  font-size: 1rem;
+}
+
+/* ======== FOOTER ======== */
+footer {
+  text-align: center;
+  padding: 14px;
+  background: linear-gradient(90deg, var(--cyan), var(--cyan-dark));
+  color: var(--white);
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-top: 40px;
+}
+
+/* ======== RESPONSIVE ======== */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero img.logo {
+    width: 120px;
+  }
+  .game-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .game-card {
+    max-width: 160px;
+  }
+  .game-card img {
+    height: auto;
+  }
+  .topup-container {
+    margin: 20px 10px;
+    padding: 20px 10px;
+  }
+}
+/* ======== BANNER (Top-Up Pages) ======== */
+.banner {
+  background: linear-gradient(180deg, var(--cyan), var(--white));
+  padding: 30px 0;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0, 230, 255, 0.2);
+}
+
+.banner-logo {
+  width: 100px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 230, 255, 0.3);
+}
+header .logo {
+  height: 35px;
+  width: auto;
+}
+
+.banner-logo {
+  width: 90px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 230, 255, 0.3);
+}
+/* ======== SUPPORT BUTTONS (Footer) ======== */
+.support-links {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 10px;
+}
+
+.support-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--white);
+  border: 2px solid var(--cyan);
+  border-radius: 6px;
+  padding: 6px 12px;
+  color: var(--cyan-dark);
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: 0.3s;
+  box-shadow: 0 0 8px rgba(0, 230, 255, 0.2);
+}
+
+.support-btn img {
+  width: 18px;
+  height: 18px;
+}
+
+.support-btn:hover {
+  background: var(--cyan);
+  color: var(--dark);
+  box-shadow: 0 0 12px var(--cyan);
+}
+
+/* Responsive: stack buttons on small screens */
+@media (max-width: 600px) {
+  .support-links {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+/* =========================================
+   SMALL CENTERED LOGO (Homepage / Banner)
+========================================= */
+
+.hero img.logo,
+.banner img {
+  width: 90px;          /* smaller size */
+  height: auto;
+  display: block;
+  margin: 20px auto;    /* centers the logo */
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 230, 255, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hero img.logo:hover,
+.banner img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(0, 230, 255, 0.5);
+}
+
+/* Even smaller for mobile */
+@media (max-width: 600px) {
+  .hero img.logo,
+  .banner img {
+    width: 70px;
+    margin: 15px auto;
+  }
+}
+/* =========================================
+   PROMO BANNER (Homepage small clean image)
+========================================= */
+
+.promo {
+  text-align: center;
+  background: var(--white);
+  padding: 30px 0;              /* spacing around the image */
+}
+
+.promo img {
+  width: 120px;                 /* smaller image */
+  height: auto;
+  display: inline-block;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0, 230, 255, 0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.promo img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(0, 230, 255, 0.4);
+}
+
+/* Even smaller on phones */
+@media (max-width: 600px) {
+  .promo {
+    padding: 20px 0;
+  }
+
+  .promo img {
+    width: 90px;
+  }
+}
+/* Hide the bottom floating "Go to Top-Up" button */
+.go-topup,
+button.btn-glow[href*="topup"],
+a.btn-glow[href*="topup"] {
+  display: none !important;
+}
+.username-display {
+  text-align: center;
+  font-weight: 600;
+  margin-top: 10px;
+  color: #333;
+  transition: all 0.3s ease;
+}
+/* PAYMENT MODAL */
+.payment-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.payment-box {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  max-width: 320px;
+  width: 90%;
+}
+
+.qr-img {
+  width: 200px;
+  margin: 15px auto;
+}
+
+.btn-cancel {
+  margin-top: 10px;
+  background: #ccc;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* RECEIPT PAGE */
+.receipt-page {
+  display: none;
+  max-width: 500px;
+  margin: 60px auto;
+  background: #f7fafb;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,230,255,0.2);
+}
+/* ===== Receipt Page ===== */
+
+.receipt-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #f4f6f8;
+}
+
+.receipt-card {
+  background: #ffffff;
+  padding: 25px;
+  width: 100%;
+  max-width: 420px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.receipt-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.receipt-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px dashed #ddd;
+  font-size: 14px;
+}
+
+.receipt-row span {
+  color: #666;
+}
+
+.status {
+  color: #00a86b;
+  font-weight: bold;
+}
+
+.qr-section {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.qr-section img {
+  width: 200px;
+  height: 200px;
+  margin: 10px auto;
+  border-radius: 12px;
+  border: 4px solid #f1f1f1;
+}
+
+.qr-amount {
+  font-size: 22px;
+  font-weight: bold;
+  color: #ff5722;
+}
+
+.btn {
+  display: block;
+  text-align: center;
+  margin-top: 20px;
+  background: #00c4d6;
+  color: white;
+  padding: 10px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: #009fb3;
+}
+/* ===== Orders Page ===== */
+
+.orders-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 40px 10px;
+  background: #f4f6f8;
+}
+
+.orders-card {
+  background: white;
+  padding: 25px;
+  width: 100%;
+  max-width: 900px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.orders-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.orders-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.orders-table th,
+.orders-table td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  text-align: center;
+  font-size: 14px;
+}
+
+.orders-table th {
+  background: #00c4d6;
+  color: white;
+}
+
+.orders-table button {
+  padding: 6px 10px;
+  border: none;
+  background: #00c4d6;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.orders-table button:hover {
+  background: #009fb3;
+}
+
+/* Status Colors */
+.status {
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.status.pending {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.status.paid {
+  background: #d4edda;
+  color: #155724;
+}
+
+.status.confirmed {
+  background: #cce5ff;
+  color: #004085;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+.diamond-item {
+  padding: 12px;
+  border: 1px solid #ddd;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.diamond-item.selected {
+  background: #00c4d6;
+  color: white;
+}
+
+.receipt-card, .orders-card {
+  max-width: 420px;
+  margin: 30px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.qr-box {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.qr-box img {
+  width: 200px;
+  border: 4px solid #eee;
+  border-radius: 12px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background: #00c4d6;
+  color: white;
+}
+
+td, th {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+/* ===== GLOBAL ===== */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #fff;
+}
+
+/* ===== CONTAINER ===== */
+.topup-container {
+  max-width: 520px;
+  margin: 40px auto;
+  background: #111827;
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+/* ===== TITLE ===== */
+.topup-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #38bdf8;
+}
+
+/* ===== INPUTS ===== */
+input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: #1f2933;
+  color: #fff;
+}
+
+input::placeholder {
+  color: #9ca3af;
+}
+
+/* ===== CHECK ID ===== */
+#checkIdBtn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#checkIdBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0,114,255,0.4);
+}
+
+.username-display {
+  margin-top: 10px;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* ===== RESET ===== */
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(180deg, #00e5ff, #e0f7fa);
+  color: #03363d;
+}
+
+/* ===== HEADER ===== */
+header {
+  background: linear-gradient(90deg, #00cfff, #00e5ff);
+  padding: 14px 40px;
+  color: #fff;
+}
+
+header nav {
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+}
+
+header nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+header nav a:hover {
+  text-decoration: underline;
+}
+
+/* ===== MAIN CARD ===== */
+.topup-container {
+  max-width: 520px;
+  margin: 60px auto;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== TITLE ===== */
+.topup-container h2 {
+  text-align: center;
+  margin-bottom: 16px;
+  color: #00bcd4;
+}
+
+/* ===== INPUTS ===== */
+input[type="text"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  border: 2px solid #b2ebf2;
+  outline: none;
+  font-size: 14px;
+}
+
+input[type="text"]:focus {
+  border-color: #00bcd4;
+}
+
+/* ===== CHECK ID BUTTON ===== */
+#checkIdBtn {
+  width: 100%;
+  padding: 12px;
+  background: #00cfff;
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+#checkIdBtn:hover {
+  background: #00b0ff;
+}
+
+/* ===== PLAYER NAME ===== */
+.username-display {
+  margin-top: 10px;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* ===== DIAMOND GRID ===== */
+#diamondList {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.diamond-item {
+  padding: 12px 8px;
+  background: #f0fdff;
+  border: 2px solid #00e5ff;
+  border-radius: 10px;
+  text-align: center;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.25s;
+}
+
+.diamond-item:hover {
+  background: #e0f7fa;
+  transform: translateY(-2px);
+}
+
+.diamond-item.selected {
+  background: #00e5ff;
+  color: #fff;
+  border-color: #00bcd4;
+}
+
+/* ===== PAYMENT ===== */
+.payment-methods {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.payment-methods label {
+  background: #f0fdff;
+  border: 2px solid #00e5ff;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.payment-methods input {
+  margin-right: 6px;
+}
+
+/* ===== TOTAL ===== */
+.total-box {
+  margin-top: 12px;
+  text-align: right;
+  font-weight: bold;
+  color: #0097a7;
+}
+
+/* ===== BUY BUTTON ===== */
+#buyNowBtn {
+  width: 100%;
+  margin-top: 18px;
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(135deg, #00cfff, #00e5ff);
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+#buyNowBtn:hover {
+  background: linear-gradient(135deg, #00b0ff, #00cfff);
+  transform: translateY(-2px);
+}
+
+/* ===== PAYMENT MODAL ===== */
+#paymentModal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  justify-content: center;
+  align-items: center;
+}
+
+.payment-box {
+  background: #fff;
+  padding: 20px;
+  border-radius: 14px;
+  width: 320px;
+  text-align: center;
+}
+
+.payment-box h3 {
+  color: #00bcd4;
+}
+
+.payment-box img {
+  width: 200px;
+  margin: 14px 0;
+}
+
+/* ===== RECEIPT ===== */
+.receipt-card {
+  max-width: 420px;
+  margin: 50px auto;
+  background: #fff;
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.receipt-card h2 {
+  text-align: center;
+  color: #00bcd4;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  margin-top: 60px;
+  padding: 16px;
+  text-align: center;
+  background: #00cfff;
+  color: white;
+}
+/* ===============================
+   PRINT / PDF RECEIPT
+================================ */
+
+@media print {
+  body {
+    background: white !important;
+  }
+
+  header, footer, .btn {
+    display: none !important;
+  }
+
+  .receipt-card {
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    max-width: 100% !important;
+  }
+}
+.terms-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.terms-content {
+  background: #fff;
+  padding: 24px;
+  max-width: 400px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.terms-content h2 {
+  color: #00bcd4;
+}
+
+.terms-content button {
+  margin-top: 16px;
+  padding: 10px 20px;
+  background: #00bcd4;
+  border: none;
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.receipt-card {
+  max-width: 420px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.15);
+}
+
+.status.paid {
+  color: #00c853;
+  font-weight: bold;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  text-align: center;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  text-align: center;
+}
+
+th {
+  background: #00bcd4;
+  color: white;
+}
+:root {
+  --primary: #00e5ff;
+  --primary-dark: #00bcd4;
+  --bg: #f7fafb;
+  --text: #03363d;
+  --card: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* HEADER */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: linear-gradient(90deg, var(--primary), var(--primary-dark));
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  color: white;
+}
+
+header img {
+  height: 36px;
+}
+
+nav a {
+  color: white;
+  margin-left: 16px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+nav a.active {
+  text-decoration: underline;
+}
+
+/* BUTTON */
+.btn {
+  background: var(--primary);
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: white;
+  color: var(--primary-dark);
+}
+
+/* CARD */
+.card {
+  background: var(--card);
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.08);
+}
+
+/* CONTAINER */
+.container {
+  max-width: 520px;
+  margin: 40px auto;
+  padding: 0 14px;
+}
+
+/* INPUTS */
+input[type="text"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  border: 2px solid #b2ebf2;
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--primary-dark);
+}
+
+/* DIAMONDS */
+#diamondList {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 10px;
+}
+
+.diamond {
+  border: 2px solid var(--primary);
+  border-radius: 10px;
+  padding: 12px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.diamond.selected {
+  background: var(--primary);
+  color: white;
+}
+
+/* FOOTER */
+footer {
+  margin-top: 60px;
+  background: linear-gradient(90deg, var(--primary), var(--primary-dark));
+  color: white;
+  text-align: center;
+  padding: 14px;
+}

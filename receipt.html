@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Payment Receipt</title>
+
+<link rel="stylesheet" href="receipt.css">
+<script src="https://cdn.jsdelivr.net/npm/qrcodejs/qrcode.min.js"></script>
+</head>
+
+<body>
+
+<div class="page">
+
+  <div class="invoice">
+
+    <!-- HEADER -->
+    <div class="header">
+      <img src="assets/logo.png" class="logo">
+      <div class="company">
+        <h2>YXNG KAI</h2>
+        <p>📞 +855 96 719 5017</p>
+        <p>📧 support@yxngkai.com</p>
+      </div>
+    </div>
+
+    <hr>
+
+    <!-- TITLE -->
+    <h1>🧾 PAYMENT RECEIPT</h1>
+
+    <!-- INFO -->
+    <div class="info">
+      <p><strong>Invoice ID:</strong> <span id="invoiceId"></span></p>
+      <p><strong>Date:</strong> <span id="time"></span></p>
+    </div>
+
+    <!-- DETAILS TABLE -->
+    <table>
+      <tr>
+        <th>User</th>
+        <td id="player"></td>
+      </tr>
+      <tr>
+        <th>User ID</th>
+        <td id="userId"></td>
+      </tr>
+      <tr>
+        <th>Zone ID</th>
+        <td id="zoneId"></td>
+      </tr>
+      <tr>
+        <th>Package</th>
+        <td id="package"></td>
+      </tr>
+      <tr>
+        <th>Amount</th>
+        <td>$<span id="amount"></span></td>
+      </tr>
+      <tr>
+        <th>Payment</th>
+        <td id="payment"></td>
+      </tr>
+      <tr>
+        <th>Status</th>
+        <td class="paid">✔ PAID</td>
+      </tr>
+    </table>
+
+    <!-- QR SECTION -->
+    <div class="qr-section">
+      <h3>KHQR – Scan to Pay</h3>
+      <div id="qrcode"></div>
+      <p class="qr-note">
+        Supported by ABA, ACLEDA, Wing, TrueMoney
+      </p>
+    </div>
+
+    <p class="thanks">🙏 Thank you for your purchase</p>
+
+    <button onclick="window.print()">📄 Download PDF</button>
+
+  </div>
+
+</div>
+
+<script src="receipt.js"></script>
+</body>
+</html>
